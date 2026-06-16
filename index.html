@@ -1,0 +1,1284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MCM Roofing — Expert roofing, fascias, soffits & guttering across Warrington, Chester, Liverpool, Wales & Cheshire. 100% recommended. 109 five-star reviews. Call +44 7468 038315." />
+  <meta name="keywords" content="roofing Ellesmere Port, roofer Chester, roofer Liverpool, fascias soffits guttering, MCM roofing, roofing Warrington, roofing Wales, Cheshire roofer" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="MCM Roofing | 100% Recommended Roofers" />
+  <meta property="og:description" content="Family-run roofing specialists serving Warrington, Chester, Liverpool, Wales & Cheshire. 109 five-star reviews." />
+  <meta property="og:type" content="website" />
+  <title>MCM Roofing | Expert Roofers — Ellesmere Port, Chester, Liverpool & Warrington</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Barlow+Condensed:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ─── TOKENS ─────────────────────────────────────────────── */
+    :root {
+      --red:       #C0162A;
+      --red-dark:  #8B0D1C;
+      --red-glow:  rgba(192,22,42,0.18);
+      --silver:    #C8CDD4;
+      --silver-lt: #E8EAED;
+      --silver-dk: #7A8290;
+      --black:     #0A0A0B;
+      --off-black: #111214;
+      --panel:     #16181B;
+      --white:     #FFFFFF;
+      --font-display: 'Bebas Neue', sans-serif;
+      --font-cond:    'Barlow Condensed', sans-serif;
+      --font-body:    'Barlow', sans-serif;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* ─── RESET ──────────────────────────────────────────────── */
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      background: var(--black);
+      color: var(--silver-lt);
+      font-family: var(--font-body);
+      font-weight: 300;
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+    img:not(.nav-logo-img) { display: block; width: 100%; }
+    a  { text-decoration: none; color: inherit; }
+
+    /* ─── NAV ────────────────────────────────────────────────── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 5vw;
+      height: 72px;
+      background: rgba(10,10,11,0.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(200,205,212,0.08);
+      transition: background 0.4s;
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+    }
+    .nav-logo-img {
+      height: 48px;
+      width: auto;
+      display: block;
+      object-fit: contain;
+    }
+    .nav-links {
+      display: flex; gap: 2.2rem;
+      list-style: none;
+      font-family: var(--font-cond);
+      font-size: 0.82rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+    .nav-links a { color: var(--silver); transition: color 0.25s; }
+    .nav-links a:hover { color: var(--white); }
+    .nav-cta {
+      display: flex; align-items: center; gap: 0.5rem;
+      background: var(--red);
+      color: var(--white);
+      padding: 0.55rem 1.4rem;
+      font-family: var(--font-cond);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      transition: background 0.25s, transform 0.2s;
+    }
+    .nav-cta:hover { background: var(--red-dark); transform: translateY(-1px); }
+    .hamburger {
+      display: none; flex-direction: column; justify-content: center;
+      gap: 5px; cursor: pointer; padding: 4px; background: none; border: none;
+    }
+    .hamburger span {
+      display: block; width: 26px; height: 2px;
+      background: var(--silver-lt); border-radius: 2px;
+      transition: transform 0.3s, opacity 0.3s;
+    }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+    .mobile-menu {
+      display: none; position: fixed; top: 72px; left: 0; right: 0; bottom: 0;
+      background: rgba(10,10,11,0.97); backdrop-filter: blur(20px);
+      z-index: 99; flex-direction: column; align-items: center;
+      justify-content: center; gap: 2.5rem;
+      font-family: var(--font-cond); font-size: 1.5rem;
+      letter-spacing: 0.1em; text-transform: uppercase; font-weight: 600;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a { color: var(--silver-lt); transition: color 0.2s; }
+    .mobile-menu a:hover { color: var(--red); }
+    .mobile-menu .m-cta {
+      background: var(--red); color: var(--white);
+      padding: 0.8rem 2.5rem; margin-top: 0.5rem;
+    }
+
+    /* ─── HERO ───────────────────────────────────────────────── */
+    .hero {
+      min-height: 100vh;
+      display: flex; flex-direction: column;
+      justify-content: flex-end;
+      padding: 0 5vw 8vh;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(to top, rgba(10,10,11,0.96) 0%, rgba(10,10,11,0.55) 50%, rgba(10,10,11,0.35) 100%),
+        linear-gradient(130deg, rgba(192,22,42,0.12) 0%, transparent 55%);
+      z-index: 1;
+    }
+    /* Animated tile grid — signature element */
+    .hero-tiles {
+      position: absolute; inset: 0; z-index: 0;
+      display: grid;
+      grid-template-columns: repeat(8, 1fr);
+      grid-template-rows: repeat(6, 1fr);
+      overflow: hidden;
+    }
+    .tile {
+      background: var(--panel);
+      border: 1px solid rgba(200,205,212,0.04);
+      transition: background 1.2s, opacity 1.2s;
+    }
+    .tile.lit {
+      background: linear-gradient(135deg, rgba(192,22,42,0.35), rgba(200,205,212,0.08));
+    }
+    /* Roof silhouette SVG overlay */
+    .hero-roof {
+      position: absolute; bottom: 0; left: 0; right: 0;
+      z-index: 2; opacity: 0.06; pointer-events: none;
+    }
+    .hero-content {
+      position: relative; z-index: 3;
+      max-width: 900px;
+    }
+    .hero-eyebrow {
+      font-family: var(--font-cond);
+      font-size: 0.78rem; font-weight: 600;
+      letter-spacing: 0.22em; text-transform: uppercase;
+      color: var(--red);
+      display: flex; align-items: center; gap: 0.8rem;
+      margin-bottom: 1.2rem;
+      opacity: 0; transform: translateY(20px);
+      animation: fadeUp 0.9s var(--ease-out) 0.3s forwards;
+    }
+    .hero-eyebrow::before {
+      content: ''; width: 32px; height: 1px; background: var(--red);
+    }
+    .hero-h1 {
+      font-family: var(--font-display);
+      font-size: clamp(3.8rem, 10vw, 9rem);
+      line-height: 0.92;
+      letter-spacing: 0.02em;
+      color: var(--white);
+      opacity: 0; transform: translateY(30px);
+      animation: fadeUp 1s var(--ease-out) 0.5s forwards;
+    }
+    .hero-h1 .line-red { color: var(--red); display: block; }
+    .hero-sub {
+      margin-top: 1.8rem;
+      max-width: 520px;
+      font-size: 1.05rem;
+      color: var(--silver);
+      opacity: 0; transform: translateY(20px);
+      animation: fadeUp 0.9s var(--ease-out) 0.75s forwards;
+    }
+    .hero-actions {
+      display: flex; flex-wrap: wrap; gap: 1rem;
+      margin-top: 2.5rem;
+      opacity: 0; transform: translateY(20px);
+      animation: fadeUp 0.9s var(--ease-out) 0.95s forwards;
+    }
+    .btn-primary {
+      display: inline-flex; align-items: center; gap: 0.6rem;
+      background: var(--red);
+      color: var(--white);
+      padding: 1rem 2.2rem;
+      font-family: var(--font-cond);
+      font-size: 0.88rem; font-weight: 700;
+      letter-spacing: 0.14em; text-transform: uppercase;
+      transition: background 0.25s, transform 0.2s, box-shadow 0.25s;
+    }
+    .btn-primary:hover {
+      background: var(--red-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px var(--red-glow);
+    }
+    .btn-outline {
+      display: inline-flex; align-items: center; gap: 0.6rem;
+      background: transparent;
+      color: var(--silver-lt);
+      padding: 1rem 2.2rem;
+      border: 1px solid rgba(200,205,212,0.3);
+      font-family: var(--font-cond);
+      font-size: 0.88rem; font-weight: 600;
+      letter-spacing: 0.14em; text-transform: uppercase;
+      transition: border-color 0.25s, color 0.25s, transform 0.2s;
+    }
+    .btn-outline:hover {
+      border-color: var(--silver-lt);
+      color: var(--white);
+      transform: translateY(-2px);
+    }
+    .hero-stat-row {
+      display: flex; gap: 3rem;
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(200,205,212,0.1);
+      opacity: 0;
+      animation: fadeUp 0.9s var(--ease-out) 1.2s forwards;
+    }
+    .hero-stat-item { display: flex; flex-direction: column; gap: 0.2rem; }
+    .hero-stat-num {
+      font-family: var(--font-display);
+      font-size: 2.4rem;
+      color: var(--white);
+      line-height: 1;
+    }
+    .hero-stat-num span { color: var(--red); }
+    .hero-stat-label {
+      font-family: var(--font-cond);
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--silver-dk);
+    }
+
+    /* ─── SECTION SHARED ─────────────────────────────────────── */
+    section { padding: 8rem 5vw; }
+    .section-label {
+      font-family: var(--font-cond);
+      font-size: 0.72rem; font-weight: 600;
+      letter-spacing: 0.22em; text-transform: uppercase;
+      color: var(--red);
+      display: flex; align-items: center; gap: 0.8rem;
+      margin-bottom: 1.4rem;
+    }
+    .section-label::before {
+      content: ''; width: 28px; height: 1px; background: var(--red);
+    }
+    .section-h2 {
+      font-family: var(--font-display);
+      font-size: clamp(2.8rem, 6vw, 5.2rem);
+      line-height: 0.95;
+      color: var(--white);
+    }
+    .section-h2 em { color: var(--red); font-style: normal; }
+
+    /* ─── REVEAL ANIMATION ────────────────────────────────────── */
+    .reveal {
+      opacity: 0; transform: translateY(40px);
+      transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.32s; }
+    .reveal-delay-4 { transition-delay: 0.44s; }
+
+    /* ─── TRUST BAR ──────────────────────────────────────────── */
+    .trust-bar {
+      padding: 0;
+      background: var(--panel);
+      border-top: 1px solid rgba(200,205,212,0.07);
+      border-bottom: 1px solid rgba(200,205,212,0.07);
+    }
+    .trust-inner {
+      display: flex; flex-wrap: wrap;
+      padding: 2.4rem 5vw;
+      gap: 0;
+    }
+    .trust-item {
+      flex: 1 1 200px;
+      display: flex; align-items: center; gap: 1rem;
+      padding: 0.8rem 1.6rem;
+      border-right: 1px solid rgba(200,205,212,0.08);
+    }
+    .trust-item:last-child { border-right: none; }
+    .trust-icon {
+      width: 44px; height: 44px;
+      background: var(--red-glow);
+      border: 1px solid rgba(192,22,42,0.3);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      color: var(--red); font-size: 1.2rem;
+    }
+    .trust-text-num {
+      font-family: var(--font-display);
+      font-size: 1.6rem; color: var(--white); line-height: 1;
+    }
+    .trust-text-label {
+      font-size: 0.78rem; color: var(--silver-dk);
+      font-family: var(--font-cond); letter-spacing: 0.06em;
+    }
+
+    /* ─── SERVICES ───────────────────────────────────────────── */
+    .services-section { background: var(--off-black); }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1px;
+      background: rgba(200,205,212,0.07);
+      margin-top: 4rem;
+      border: 1px solid rgba(200,205,212,0.07);
+    }
+    .service-card {
+      background: var(--off-black);
+      padding: 2.8rem 2.4rem;
+      position: relative;
+      overflow: hidden;
+      transition: background 0.35s;
+      cursor: default;
+    }
+    .service-card::after {
+      content: '';
+      position: absolute; bottom: 0; left: 0;
+      width: 0; height: 3px;
+      background: var(--red);
+      transition: width 0.4s var(--ease-out);
+    }
+    .service-card:hover { background: var(--panel); }
+    .service-card:hover::after { width: 100%; }
+    .service-num {
+      font-family: var(--font-display);
+      font-size: 3.5rem;
+      color: rgba(200,205,212,0.06);
+      line-height: 1;
+      margin-bottom: 1rem;
+      transition: color 0.35s;
+    }
+    .service-card:hover .service-num { color: var(--red-glow); }
+    .service-icon {
+      width: 48px; height: 48px; margin-bottom: 1.2rem;
+      color: var(--red);
+    }
+    .service-name {
+      font-family: var(--font-cond);
+      font-size: 1.3rem; font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--white);
+      text-transform: uppercase;
+      margin-bottom: 0.7rem;
+    }
+    .service-desc { font-size: 0.9rem; color: var(--silver-dk); line-height: 1.6; }
+
+    /* ─── WHY MCM ─────────────────────────────────────────────── */
+    .why-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6vw;
+      align-items: center;
+    }
+    .why-visual {
+      position: relative;
+      min-height: 520px;
+    }
+    .why-img-main {
+      width: 100%; height: 100%;
+      min-height: 520px;
+      background:
+        linear-gradient(160deg, rgba(192,22,42,0.25) 0%, rgba(10,10,11,0.6) 60%),
+        repeating-linear-gradient(
+          -45deg,
+          rgba(200,205,212,0.03) 0px,
+          rgba(200,205,212,0.03) 1px,
+          transparent 1px,
+          transparent 12px
+        );
+      border: 1px solid rgba(200,205,212,0.1);
+      display: flex; align-items: center; justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+    /* Animated tile pattern inside why box */
+    .why-pattern {
+      position: absolute; inset: 0;
+      background-image:
+        repeating-linear-gradient(0deg, transparent, transparent 39px, rgba(200,205,212,0.04) 39px, rgba(200,205,212,0.04) 40px),
+        repeating-linear-gradient(90deg, transparent, transparent 39px, rgba(200,205,212,0.04) 39px, rgba(200,205,212,0.04) 40px);
+    }
+    .why-badge {
+      position: relative; z-index: 2;
+      text-align: center;
+    }
+    .why-badge-num {
+      font-family: var(--font-display);
+      font-size: 7rem;
+      color: var(--white);
+      line-height: 1;
+    }
+    .why-badge-num span { color: var(--red); }
+    .why-badge-text {
+      font-family: var(--font-cond);
+      font-size: 0.88rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--silver-dk);
+      margin-top: 0.4rem;
+    }
+    .why-corner {
+      position: absolute;
+      width: 40px; height: 40px;
+      border-color: var(--red);
+      border-style: solid;
+    }
+    .why-corner.tl { top: 20px; left: 20px; border-width: 2px 0 0 2px; }
+    .why-corner.br { bottom: 20px; right: 20px; border-width: 0 2px 2px 0; }
+    .why-list { margin-top: 3rem; display: flex; flex-direction: column; gap: 1.4rem; }
+    .why-item {
+      display: flex; align-items: flex-start; gap: 1.2rem;
+      padding: 1.4rem 1.6rem;
+      border: 1px solid rgba(200,205,212,0.08);
+      background: var(--panel);
+      transition: border-color 0.3s, transform 0.3s;
+    }
+    .why-item:hover {
+      border-color: rgba(192,22,42,0.4);
+      transform: translateX(6px);
+    }
+    .why-item-icon {
+      width: 42px; height: 42px; flex-shrink: 0;
+      background: var(--red-glow);
+      border: 1px solid rgba(192,22,42,0.3);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--red); font-size: 1rem;
+    }
+    .why-item-title {
+      font-family: var(--font-cond);
+      font-size: 1.05rem; font-weight: 700;
+      letter-spacing: 0.06em; text-transform: uppercase;
+      color: var(--white); margin-bottom: 0.3rem;
+    }
+    .why-item-desc { font-size: 0.88rem; color: var(--silver-dk); }
+
+    /* ─── REVIEWS ─────────────────────────────────────────────── */
+    .reviews-section { background: var(--panel); }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+      margin-top: 4rem;
+    }
+    .review-card {
+      background: var(--off-black);
+      border: 1px solid rgba(200,205,212,0.07);
+      padding: 2.2rem;
+      position: relative;
+      transition: border-color 0.3s, transform 0.3s;
+    }
+    .review-card:hover {
+      border-color: rgba(192,22,42,0.3);
+      transform: translateY(-4px);
+    }
+    .review-stars {
+      color: var(--red); font-size: 0.95rem;
+      letter-spacing: 0.05em; margin-bottom: 1rem;
+    }
+    .review-text {
+      font-size: 0.95rem; line-height: 1.7;
+      color: var(--silver); margin-bottom: 1.4rem;
+    }
+    .review-author {
+      font-family: var(--font-cond);
+      font-size: 0.8rem; font-weight: 600;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--silver-dk);
+    }
+    .review-quote {
+      position: absolute; top: 1.6rem; right: 1.8rem;
+      font-size: 3.5rem;
+      color: rgba(192,22,42,0.12);
+      font-family: Georgia, serif;
+      line-height: 1;
+    }
+    .reviews-cta {
+      margin-top: 3rem;
+      text-align: center;
+    }
+    .reviews-summary {
+      font-family: var(--font-cond);
+      font-size: 1rem; letter-spacing: 0.08em;
+      color: var(--silver-dk); text-align: center;
+      margin-top: 2.5rem;
+    }
+    .reviews-summary strong { color: var(--white); }
+
+    /* ─── COVERAGE ────────────────────────────────────────────── */
+    .coverage-section { overflow: hidden; position: relative; }
+    .coverage-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6vw;
+      align-items: center;
+    }
+    .coverage-areas {
+      display: flex; flex-wrap: wrap; gap: 0.7rem;
+      margin-top: 2.5rem;
+    }
+    .area-tag {
+      font-family: var(--font-cond);
+      font-size: 0.8rem; font-weight: 700;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      padding: 0.5rem 1.2rem;
+      background: var(--panel);
+      border: 1px solid rgba(200,205,212,0.1);
+      color: var(--silver);
+      transition: background 0.25s, border-color 0.25s, color 0.25s;
+    }
+    .area-tag:hover {
+      background: var(--red-glow);
+      border-color: var(--red);
+      color: var(--white);
+    }
+    .coverage-map {
+      position: relative; min-height: 460px;
+      background: var(--panel);
+      border: 1px solid rgba(200,205,212,0.08);
+      display: flex; align-items: center; justify-content: center;
+      overflow: hidden;
+    }
+    .map-svg-wrap { width: 85%; opacity: 0.55; }
+    .coverage-desc {
+      margin-top: 2rem;
+      font-size: 0.95rem;
+      color: var(--silver-dk);
+      line-height: 1.7;
+    }
+
+    /* ─── PROCESS ─────────────────────────────────────────────── */
+    .process-section { background: var(--off-black); }
+    .process-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0;
+      margin-top: 4rem;
+      position: relative;
+    }
+    .process-steps::before {
+      content: '';
+      position: absolute;
+      top: 48px; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(192,22,42,0.5), transparent);
+    }
+    .process-step { padding: 0 2rem 2rem; text-align: center; }
+    .step-circle {
+      width: 96px; height: 96px;
+      border: 2px solid rgba(192,22,42,0.5);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto 1.8rem;
+      font-family: var(--font-display);
+      font-size: 2rem; color: var(--white);
+      background: var(--off-black);
+      position: relative; z-index: 1;
+      transition: background 0.35s, border-color 0.35s;
+    }
+    .process-step:hover .step-circle {
+      background: var(--red);
+      border-color: var(--red);
+    }
+    .step-title {
+      font-family: var(--font-cond);
+      font-size: 1.1rem; font-weight: 700;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--white); margin-bottom: 0.6rem;
+    }
+    .step-desc { font-size: 0.88rem; color: var(--silver-dk); }
+
+    /* ─── CONTACT / CTA ───────────────────────────────────────── */
+    .contact-section {
+      background: var(--red);
+      padding: 7rem 5vw;
+      position: relative; overflow: hidden;
+    }
+    .contact-section::before {
+      content: '';
+      position: absolute; inset: 0;
+      background:
+        repeating-linear-gradient(
+          -45deg,
+          rgba(255,255,255,0.03) 0px,
+          rgba(255,255,255,0.03) 1px,
+          transparent 1px,
+          transparent 14px
+        );
+    }
+    .contact-inner {
+      position: relative; z-index: 1;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 3rem;
+    }
+    .contact-left h2 {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 5vw, 4.5rem);
+      line-height: 0.95;
+      color: var(--white);
+    }
+    .contact-left p {
+      margin-top: 1rem;
+      font-size: 1rem;
+      color: rgba(255,255,255,0.75);
+    }
+    .contact-details { display: flex; flex-direction: column; gap: 1.4rem; }
+    .contact-item {
+      display: flex; align-items: center; gap: 1rem;
+      color: var(--white);
+    }
+    .contact-item-icon {
+      width: 48px; height: 48px; flex-shrink: 0;
+      background: rgba(255,255,255,0.15);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.15rem;
+    }
+    .contact-item-label {
+      font-family: var(--font-cond);
+      font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase;
+      color: rgba(255,255,255,0.6); margin-bottom: 0.2rem;
+    }
+    .contact-item-value {
+      font-family: var(--font-cond);
+      font-size: 1.1rem; font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+    .btn-white {
+      display: inline-flex; align-items: center; gap: 0.6rem;
+      background: var(--white); color: var(--red);
+      padding: 1rem 2.4rem;
+      font-family: var(--font-cond);
+      font-size: 0.88rem; font-weight: 700;
+      letter-spacing: 0.14em; text-transform: uppercase;
+      margin-top: 2rem;
+      transition: background 0.25s, transform 0.2s;
+    }
+    .btn-white:hover {
+      background: var(--silver-lt);
+      transform: translateY(-2px);
+    }
+
+    /* ─── FOOTER ─────────────────────────────────────────────── */
+    footer {
+      background: var(--black);
+      border-top: 1px solid rgba(200,205,212,0.07);
+      padding: 4rem 5vw 2.5rem;
+    }
+    .footer-top {
+      display: flex; flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 3rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid rgba(200,205,212,0.07);
+    }
+    .footer-brand { max-width: 280px; }
+    .footer-logo {
+      font-family: var(--font-display);
+      font-size: 2rem; letter-spacing: 0.06em;
+      color: var(--white); margin-bottom: 1rem;
+    }
+    .footer-logo span { color: var(--red); }
+    .footer-tagline { font-size: 0.88rem; color: var(--silver-dk); }
+    .footer-col-title {
+      font-family: var(--font-cond);
+      font-size: 0.75rem; font-weight: 700;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--silver-dk); margin-bottom: 1.2rem;
+    }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.65rem; }
+    .footer-links a {
+      font-size: 0.9rem; color: var(--silver);
+      transition: color 0.2s;
+    }
+    .footer-links a:hover { color: var(--white); }
+    .footer-bottom {
+      display: flex; flex-wrap: wrap;
+      justify-content: space-between; align-items: center;
+      gap: 1rem; padding-top: 2rem;
+    }
+    .footer-copy {
+      font-size: 0.8rem; color: var(--silver-dk);
+    }
+    .footer-reg {
+      font-family: var(--font-cond);
+      font-size: 0.75rem; letter-spacing: 0.1em;
+      color: rgba(200,205,212,0.35);
+      text-transform: uppercase;
+    }
+
+    /* ─── SCROLL PROGRESS ────────────────────────────────────── */
+    .scroll-progress {
+      position: fixed; top: 72px; left: 0; right: 0;
+      height: 2px; background: transparent; z-index: 99;
+    }
+    .scroll-progress-bar {
+      height: 100%; width: 0;
+      background: linear-gradient(90deg, var(--red), var(--silver));
+      transition: width 0.1s;
+    }
+
+    /* ─── KEYFRAMES ──────────────────────────────────────────── */
+    @keyframes fadeUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ─── RESPONSIVE ─────────────────────────────────────────── */
+    @media (max-width: 900px) {
+      .nav-links, .nav-cta { display: none; }
+      .hamburger { display: flex; }
+      .why-section { grid-template-columns: 1fr; }
+      .why-visual { min-height: 280px; }
+      .why-img-main { min-height: 280px; }
+      .coverage-inner { grid-template-columns: 1fr; }
+      .coverage-map { min-height: 260px; }
+      .contact-inner { flex-direction: column; }
+    }
+    @media (max-width: 600px) {
+      section { padding: 5rem 5vw; }
+      .hero { padding: 0 5vw 6vh; }
+      .hero-stat-row { flex-wrap: wrap; gap: 2rem; }
+      .process-steps::before { display: none; }
+      .trust-item { border-right: none; border-bottom: 1px solid rgba(200,205,212,0.08); }
+      .trust-item:last-child { border-bottom: none; }
+      .footer-top { flex-direction: column; }
+      .why-list { gap: 1rem; }
+    }
+
+    /* Reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      .reveal, .hero-eyebrow, .hero-h1, .hero-sub, .hero-actions, .hero-stat-row {
+        opacity: 1 !important; transform: none !important;
+        animation: none !important; transition: none !important;
+      }
+    }
+  </style>
+
+  <!-- Schema.org Local Business -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RoofingContractor",
+    "name": "MCM Roofing",
+    "description": "Family-run roofing specialists offering full roofing, fascias, soffits, guttering and dry verge services across Ellesmere Port, Chester, Liverpool, Warrington and Wales.",
+    "url": "https://mcmroofing.co.uk",
+    "telephone": "+447468038315",
+    "email": "mcmroofing.enquiries@outlook.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Great Sutton, Ellesmere Port",
+      "addressRegion": "Cheshire",
+      "addressCountry": "GB"
+    },
+    "areaServed": ["Warrington","Chester","Liverpool","Wales","Cheshire West"],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5",
+      "reviewCount": "109"
+    },
+    "sameAs": ["https://www.facebook.com/mcmroofing.co.uk"]
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- SCROLL PROGRESS -->
+  <div class="scroll-progress"><div class="scroll-progress-bar" id="scrollBar"></div></div>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="nav-logo">
+      <img src="mcm.jpeg" alt="MCM Roofing" class="nav-logo-img" />
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why">About</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#coverage">Coverage</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="tel:+447468038315" class="nav-cta">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 12.09 19.79 19.79 0 0110 3.48 2 2 0 0112 1.48h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L16.09 9a16 16 0 006.91 6.91l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+      Call Now
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services" onclick="closeMenu()">Services</a>
+    <a href="#why" onclick="closeMenu()">About</a>
+    <a href="#reviews" onclick="closeMenu()">Reviews</a>
+    <a href="#coverage" onclick="closeMenu()">Coverage</a>
+    <a href="#contact" onclick="closeMenu()" class="m-cta">Get a Free Quote</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-tiles" id="heroTiles"></div>
+    <div class="hero-bg"></div>
+
+    <!-- Roof silhouette SVG -->
+    <svg class="hero-roof" viewBox="0 0 1440 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <polygon points="0,300 720,0 1440,300" fill="white"/>
+    </svg>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">Ellesmere Port · Chester · Liverpool · Warrington</div>
+      <h1 class="hero-h1">
+        Roofing Built
+        <span class="line-red">to Last.</span>
+      </h1>
+      <p class="hero-sub">MCM Roofing — a family-run business that takes pride in the quality of every tile, fascia, and gutter we lay. No shortcuts. No compromises.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+          Get a Free Quote
+        </a>
+        <a href="tel:+447468038315" class="btn-outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 12.09 19.79 19.79 0 0110 3.48 2 2 0 0112 1.48h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L16.09 9a16 16 0 006.91 6.91l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+          +44 7468 038315
+        </a>
+      </div>
+      <div class="hero-stat-row">
+        <div class="hero-stat-item">
+          <span class="hero-stat-num">109<span>★</span></span>
+          <span class="hero-stat-label">Five-Star Reviews</span>
+        </div>
+        <div class="hero-stat-item">
+          <span class="hero-stat-num">100<span>%</span></span>
+          <span class="hero-stat-label">Recommended Rate</span>
+        </div>
+        <div class="hero-stat-item">
+          <span class="hero-stat-num">1.6K<span>+</span></span>
+          <span class="hero-stat-label">Satisfied Customers</span>
+        </div>
+        <div class="hero-stat-item">
+          <span class="hero-stat-num">529<span>+</span></span>
+          <span class="hero-stat-label">Projects Completed</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar">
+    <div class="trust-inner">
+      <div class="trust-item reveal">
+        <div class="trust-icon">★</div>
+        <div>
+          <div class="trust-text-num">100%</div>
+          <div class="trust-text-label">Recommend Rate</div>
+        </div>
+      </div>
+      <div class="trust-item reveal reveal-delay-1">
+        <div class="trust-icon">🏠</div>
+        <div>
+          <div class="trust-text-num">Family</div>
+          <div class="trust-text-label">Run Business</div>
+        </div>
+      </div>
+      <div class="trust-item reveal reveal-delay-2">
+        <div class="trust-icon">📍</div>
+        <div>
+          <div class="trust-text-num">Local</div>
+          <div class="trust-text-label">Ellesmere Port Based</div>
+        </div>
+      </div>
+      <div class="trust-item reveal reveal-delay-3">
+        <div class="trust-icon">✓</div>
+        <div>
+          <div class="trust-text-num">Free</div>
+          <div class="trust-text-label">Quotes & Surveys</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="services-section" id="services">
+    <div class="section-label reveal">Our Services</div>
+    <h2 class="section-h2 reveal reveal-delay-1">Everything <em>Above</em><br>Your Head.</h2>
+    <div class="services-grid">
+
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-num">01</div>
+        <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="24,4 44,28 4,28"/><rect x="16" y="28" width="16" height="16"/></svg>
+        <div class="service-name">Full Roof Replacement</div>
+        <p class="service-desc">Complete strip and relay with premium tiles — flat or pitched. We handle everything from battens to ridge tiles, leaving a watertight finish built to last decades.</p>
+      </div>
+
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-num">02</div>
+        <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 32 Q24 10 40 32"/><line x1="8" y1="32" x2="40" y2="32"/></svg>
+        <div class="service-name">Roof Repairs</div>
+        <p class="service-desc">Missing or broken tiles, leaks, flashing failures — diagnosed fast and repaired properly. We don't patch problems, we fix the cause.</p>
+      </div>
+
+      <div class="service-card reveal reveal-delay-3">
+        <div class="service-num">03</div>
+        <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="8" width="40" height="6" rx="1"/><line x1="4" y1="14" x2="4" y2="44"/><line x1="44" y1="14" x2="44" y2="44"/></svg>
+        <div class="service-name">Fascias & Soffits</div>
+        <p class="service-desc">All old timber removed and replaced with modern uPVC fascias and soffits. Low maintenance, weatherproof, and clean — finished to a showroom standard.</p>
+      </div>
+
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-num">04</div>
+        <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 14 H40 Q42 14 42 16 V36 Q42 38 40 38 H8 Q6 38 6 36 V16 Q6 14 8 14Z"/><line x1="6" y1="22" x2="42" y2="22"/></svg>
+        <div class="service-name">Guttering</div>
+        <p class="service-desc">New gutter runs, downpipes and connections — all aligned to correct falls and clear of blockages. Keeps water away from your foundations and walls.</p>
+      </div>
+
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-num">05</div>
+        <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="24,6 38,24 24,42 10,24"/></svg>
+        <div class="service-name">Dry Verge Caps</div>
+        <p class="service-desc">Mortar-free dry verge systems that resist wind lift and weathering, providing a neat, maintenance-free edge to every gable end.</p>
+      </div>
+
+      <div class="service-card reveal reveal-delay-3">
+        <div class="service-num">06</div>
+        <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="6" width="36" height="36" rx="2"/><line x1="6" y1="20" x2="42" y2="20"/><line x1="20" y1="6" x2="20" y2="42"/></svg>
+        <div class="service-name">Flat Roofing</div>
+        <p class="service-desc">EPDM and felt flat roof installations for extensions, garages and outbuildings. Fully sealed and guaranteed against water ingress.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WHY MCM -->
+  <section id="why" style="padding: 8rem 5vw;">
+    <div class="why-section">
+      <div class="why-visual reveal">
+        <div class="why-img-main">
+          <div class="why-pattern"></div>
+          <div class="why-badge">
+            <div class="why-badge-num">109<span>★</span></div>
+            <div class="why-badge-text">Five-Star Reviews</div>
+          </div>
+          <div class="why-corner tl"></div>
+          <div class="why-corner br"></div>
+        </div>
+      </div>
+      <div>
+        <div class="section-label reveal">Why MCM</div>
+        <h2 class="section-h2 reveal reveal-delay-1">Pride in Every<br>Tile We <em>Lay.</em></h2>
+        <div class="why-list">
+          <div class="why-item reveal reveal-delay-1">
+            <div class="why-item-icon">★</div>
+            <div>
+              <div class="why-item-title">100% Recommended</div>
+              <p class="why-item-desc">Not one unhappy customer across 109 independent reviews. We let our work and our clients' words speak for us.</p>
+            </div>
+          </div>
+          <div class="why-item reveal reveal-delay-2">
+            <div class="why-item-icon">🏠</div>
+            <div>
+              <div class="why-item-title">Family-Run Values</div>
+              <p class="why-item-desc">MCM is independent and family-run. You speak directly with the people doing the work — no call centres, no sub-contractors.</p>
+            </div>
+          </div>
+          <div class="why-item reveal reveal-delay-3">
+            <div class="why-item-icon">✓</div>
+            <div>
+              <div class="why-item-title">Quality Workmanship</div>
+              <p class="why-item-desc">We take pride in workmanship on every project, large or small. Jobs are done once and done right — to a standard we'd want on our own homes.</p>
+            </div>
+          </div>
+          <div class="why-item reveal reveal-delay-4">
+            <div class="why-item-icon">📍</div>
+            <div>
+              <div class="why-item-title">Local Knowledge</div>
+              <p class="why-item-desc">Based in Ellesmere Port, we know the homes, the weather, and the building styles across Cheshire, Merseyside and North Wales.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process-section" id="process">
+    <div class="section-label reveal">How It Works</div>
+    <h2 class="section-h2 reveal reveal-delay-1">Simple Process,<br><em>Exceptional</em> Results.</h2>
+    <div class="process-steps">
+      <div class="process-step reveal reveal-delay-1">
+        <div class="step-circle">01</div>
+        <div class="step-title">Free Survey</div>
+        <p class="step-desc">We visit, inspect your roof thoroughly and give you an honest assessment — no hard sell, no inflated quotes.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-2">
+        <div class="step-circle">02</div>
+        <div class="step-title">Clear Quote</div>
+        <p class="step-desc">You receive a detailed written quote covering materials and labour. No hidden costs. No surprises on completion.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-3">
+        <div class="step-circle">03</div>
+        <div class="step-title">Expert Installation</div>
+        <p class="step-desc">Our team arrives on time, works cleanly and completes the job to the highest standard — treating your property with care.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-4">
+        <div class="step-circle">04</div>
+        <div class="step-title">Final Sign-Off</div>
+        <p class="step-desc">We walk you around the finished work, answer every question, and leave only when you're completely satisfied.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews-section" id="reviews">
+    <div class="section-label reveal">Customer Reviews</div>
+    <h2 class="section-h2 reveal reveal-delay-1">Don't Take<br>Our <em>Word</em> For It.</h2>
+    <div class="reviews-grid">
+
+      <div class="review-card reveal reveal-delay-1">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Absolutely brilliant from start to finish. New fascias, soffits and gutters all replaced and looking fantastic. Clean, tidy and professional throughout. Highly recommend MCM to anyone.</p>
+        <div class="review-author">— Sarah T., Chester</div>
+      </div>
+
+      <div class="review-card reveal reveal-delay-2">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Had my full roof replaced by MCM. The team were punctual, worked incredibly hard and left the property spotless. The finished roof looks superb. Will be recommending to all my neighbours.</p>
+        <div class="review-author">— James H., Warrington</div>
+      </div>
+
+      <div class="review-card reveal reveal-delay-3">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Contacted MCM after a storm damaged several tiles. They were out the next day, assessed the damage honestly and had it all repaired within the week. Fair price, excellent work.</p>
+        <div class="review-author">— Lisa M., Ellesmere Port</div>
+      </div>
+
+      <div class="review-card reveal reveal-delay-1">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">A truly professional family business. Every stage was communicated clearly. The quality of materials and the standard of fitting is second to none. 10/10 without hesitation.</p>
+        <div class="review-author">— Mark D., Liverpool</div>
+      </div>
+
+      <div class="review-card reveal reveal-delay-2">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">MCM fitted dry verge caps and replaced all our guttering. The difference is night and day. Great value, great team, great results. Our house looks brand new from the outside.</p>
+        <div class="review-author">— Rachel B., North Wales</div>
+      </div>
+
+      <div class="review-card reveal reveal-delay-3">
+        <div class="review-quote">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">We've used MCM twice now — once for the fascias and again for a new flat roof on our extension. Both times: on time, on budget, quality you can see. Wouldn't use anyone else.</p>
+        <div class="review-author">— Tom & Angela K., Cheshire</div>
+      </div>
+
+    </div>
+    <p class="reviews-summary reveal" style="margin-top:3rem;">
+      <strong>109 five-star reviews</strong> · 100% recommendation rate · facebook.com/mcmroofing.co.uk
+    </p>
+  </section>
+
+  <!-- COVERAGE -->
+  <section class="coverage-section" id="coverage">
+    <div class="coverage-inner">
+      <div>
+        <div class="section-label reveal">Coverage Area</div>
+        <h2 class="section-h2 reveal reveal-delay-1">We Cover the<br>Whole <em>Region.</em></h2>
+        <p class="coverage-desc reveal reveal-delay-2">Based in Great Sutton, Ellesmere Port, MCM Roofing operates across the North West of England and into Wales. Wherever your property is, chances are we cover it.</p>
+        <div class="coverage-areas reveal reveal-delay-3">
+          <span class="area-tag">Ellesmere Port</span>
+          <span class="area-tag">Chester</span>
+          <span class="area-tag">Warrington</span>
+          <span class="area-tag">Liverpool</span>
+          <span class="area-tag">Cheshire West</span>
+          <span class="area-tag">North Wales</span>
+          <span class="area-tag">Wirral</span>
+          <span class="area-tag">Runcorn</span>
+          <span class="area-tag">Frodsham</span>
+          <span class="area-tag">Neston</span>
+        </div>
+        <p class="coverage-desc reveal reveal-delay-4" style="margin-top:1.5rem;">Not sure if we cover your area? Call us — <strong style="color:var(--white);">+44 7468 038315</strong> — and we'll let you know straight away.</p>
+      </div>
+      <div class="coverage-map reveal reveal-delay-2">
+        <!-- Stylised UK north-west map placeholder SVG -->
+        <div class="map-svg-wrap">
+          <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="rg" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#C0162A" stop-opacity="0.35"/>
+                <stop offset="100%" stop-color="transparent"/>
+              </radialGradient>
+            </defs>
+            <!-- Simplified landmass shapes -->
+            <path d="M80,20 Q110,10 150,18 Q190,25 200,60 Q210,95 195,130 Q180,165 200,200 Q220,230 210,270 Q200,310 170,340 Q140,365 110,360 Q80,355 60,330 Q40,305 50,270 Q60,240 45,210 Q30,180 40,140 Q50,100 45,70 Q40,40 80,20Z" fill="rgba(200,205,212,0.08)" stroke="rgba(200,205,212,0.2)" stroke-width="1.5"/>
+            <!-- Coverage highlight -->
+            <circle cx="130" cy="180" r="55" fill="url(#rg)" opacity="0.9"/>
+            <!-- Dots for cities -->
+            <circle cx="130" cy="165" r="5" fill="#C0162A"/>
+            <text x="140" y="169" font-family="sans-serif" font-size="9" fill="rgba(200,205,212,0.7)">Ellesmere Port</text>
+            <circle cx="155" cy="150" r="4" fill="rgba(192,22,42,0.7)"/>
+            <text x="162" y="153" font-family="sans-serif" font-size="8" fill="rgba(200,205,212,0.5)">Chester</text>
+            <circle cx="160" cy="120" r="4" fill="rgba(192,22,42,0.7)"/>
+            <text x="167" y="124" font-family="sans-serif" font-size="8" fill="rgba(200,205,212,0.5)">Warrington</text>
+            <circle cx="130" cy="105" r="4" fill="rgba(192,22,42,0.7)"/>
+            <text x="138" y="109" font-family="sans-serif" font-size="8" fill="rgba(200,205,212,0.5)">Liverpool</text>
+            <circle cx="90" cy="185" r="3.5" fill="rgba(192,22,42,0.5)"/>
+            <text x="52" y="183" font-family="sans-serif" font-size="7.5" fill="rgba(200,205,212,0.4)">N. Wales</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / CTA -->
+  <section class="contact-section" id="contact">
+    <div class="contact-inner">
+      <div class="contact-left reveal">
+        <h2>Ready for<br>a Better Roof?</h2>
+        <p>Get your free, no-obligation quote today. We respond fast.</p>
+        <a href="mailto:mcmroofing.enquiries@outlook.com" class="btn-white">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Email Us
+        </a>
+      </div>
+      <div class="contact-details reveal reveal-delay-2">
+        <a href="tel:+447468038315" class="contact-item" style="text-decoration:none;">
+          <div class="contact-item-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 12.09 19.79 19.79 0 0110 3.48 2 2 0 0112 1.48h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L16.09 9a16 16 0 006.91 6.91l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <div>
+            <div class="contact-item-label">Phone / WhatsApp</div>
+            <div class="contact-item-value">+44 7468 038315</div>
+          </div>
+        </a>
+        <a href="mailto:mcmroofing.enquiries@outlook.com" class="contact-item" style="text-decoration:none;">
+          <div class="contact-item-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <div class="contact-item-label">Email</div>
+            <div class="contact-item-value">mcmroofing.enquiries@outlook.com</div>
+          </div>
+        </a>
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <div class="contact-item-label">Based In</div>
+            <div class="contact-item-value">Great Sutton, Ellesmere Port</div>
+          </div>
+        </div>
+        <a href="https://www.facebook.com/mcmroofing.co.uk" target="_blank" class="contact-item" style="text-decoration:none;">
+          <div class="contact-item-icon" style="font-size:1.3rem; font-weight:bold;">f</div>
+          <div>
+            <div class="contact-item-label">Facebook</div>
+            <div class="contact-item-value">facebook.com/mcmroofing.co.uk</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">MCM<span>.</span></div>
+        <p class="footer-tagline">MCM Roofing — a family-run roofing specialist serving Ellesmere Port, Chester, Liverpool, Warrington, Cheshire and North Wales. Quality workmanship, honest prices.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="#services">Full Roof Replacement</a></li>
+          <li><a href="#services">Roof Repairs</a></li>
+          <li><a href="#services">Fascias & Soffits</a></li>
+          <li><a href="#services">Guttering</a></li>
+          <li><a href="#services">Dry Verge Caps</a></li>
+          <li><a href="#services">Flat Roofing</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Coverage</div>
+        <ul class="footer-links">
+          <li><a href="#coverage">Ellesmere Port</a></li>
+          <li><a href="#coverage">Chester</a></li>
+          <li><a href="#coverage">Warrington</a></li>
+          <li><a href="#coverage">Liverpool</a></li>
+          <li><a href="#coverage">North Wales</a></li>
+          <li><a href="#coverage">Cheshire West</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <ul class="footer-links">
+          <li><a href="tel:+447468038315">+44 7468 038315</a></li>
+          <li><a href="mailto:mcmroofing.enquiries@outlook.com">mcmroofing.enquiries@outlook.com</a></li>
+          <li><a href="https://www.facebook.com/mcmroofing.co.uk" target="_blank">Facebook Page</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; 2025 MCM Roofing. All rights reserved.</p>
+      <p class="footer-reg">Great Sutton · Ellesmere Port · Cheshire · United Kingdom</p>
+    </div>
+  </footer>
+
+  <script>
+    // ── HAMBURGER
+    const ham = document.getElementById('hamburger');
+    const mob = document.getElementById('mobileMenu');
+    ham.addEventListener('click', () => {
+      ham.classList.toggle('open');
+      mob.classList.toggle('open');
+    });
+    function closeMenu() {
+      ham.classList.remove('open');
+      mob.classList.remove('open');
+    }
+
+    // ── SCROLL PROGRESS
+    const bar = document.getElementById('scrollBar');
+    window.addEventListener('scroll', () => {
+      const pct = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
+      bar.style.width = pct + '%';
+    });
+
+    // ── REVEAL ON SCROLL
+    const reveals = document.querySelectorAll('.reveal');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    reveals.forEach(el => io.observe(el));
+
+    // ── ANIMATED TILE GRID
+    const tileWrap = document.getElementById('heroTiles');
+    const cols = 8, rows = 6, total = cols * rows;
+    for (let i = 0; i < total; i++) {
+      const t = document.createElement('div');
+      t.className = 'tile';
+      tileWrap.appendChild(t);
+    }
+    const tiles = tileWrap.querySelectorAll('.tile');
+    function animateTiles() {
+      const idx = Math.floor(Math.random() * total);
+      tiles[idx].classList.add('lit');
+      setTimeout(() => tiles[idx].classList.remove('lit'), 1200 + Math.random() * 1000);
+    }
+    setInterval(animateTiles, 220);
+  </script>
+</body>
+</html>
